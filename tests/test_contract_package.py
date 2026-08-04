@@ -9,11 +9,27 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = ROOT / "contracts" / "conditionproof_report_bradbury.py"
 EVIDENCE = ROOT / "docs" / "BRADBURY_TEXT_REPORT_FINALITY_EVIDENCE.md"
+DOCUMENTS = (
+    ROOT / "docs" / "README.md",
+    ROOT / "docs" / "API_REFERENCE.md",
+    ROOT / "docs" / "ARCHITECTURE.md",
+    ROOT / "docs" / "INTEGRATION_GUIDE.md",
+    ROOT / "docs" / "SECURITY_AND_LIMITS.md",
+    ROOT / "docs" / "STUDIO_DEPLOYMENT.md",
+)
 
 def digest(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 class ConditionProofPackageTests(unittest.TestCase):
+    def test_professional_documentation_set_is_present(self) -> None:
+        for document in DOCUMENTS:
+            self.assertTrue(document.is_file(), document)
+
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for required in ("docs/API_REFERENCE.md", "docs/INTEGRATION_GUIDE.md", "docs/SECURITY_AND_LIMITS.md"):
+            self.assertIn(required, readme)
+
     def test_contract_has_consensus_and_input_boundaries(self) -> None:
         source = CONTRACT.read_text(encoding="utf-8")
         for required in ("gl.nondet.web.get", "hashlib.sha256", "gl.nondet.exec_prompt", "gl.vm.run_nondet_unsafe", "Baseline report URL must use HTTPS", "Evidence report URL must use HTTPS", "MAX_REPORT_BYTES = 32_000", "MODEL_RESULT_INCONSISTENT_DAMAGE"):

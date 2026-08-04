@@ -57,7 +57,21 @@ scripts/     Local verification command
 python3 scripts/verify_package.py
 ```
 
-For a Studio deployment walkthrough, see [docs/STUDIO_DEPLOYMENT.md](docs/STUDIO_DEPLOYMENT.md). For the consensus model, scope, and limits, see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+## Documentation
+
+This package is documented as a reusable contract component, not as an application.
+
+| Document | What it covers |
+| --- | --- |
+| [Documentation index](docs/README.md) | Recommended reading order and package map. |
+| [API reference](docs/API_REFERENCE.md) | Public methods, inputs, result schema, validation, and error codes. |
+| [Architecture](docs/ARCHITECTURE.md) | Consensus lifecycle, source-identity checks, and state model. |
+| [Integration guide](docs/INTEGRATION_GUIDE.md) | How an application or workflow should prepare evidence and consume results. |
+| [Studio deployment and operations](docs/STUDIO_DEPLOYMENT.md) | Bradbury deployment, smoke checks, finality, and troubleshooting. |
+| [Security and limits](docs/SECURITY_AND_LIMITS.md) | Threat model, trust boundaries, and safe integration requirements. |
+| [Finality evidence](docs/BRADBURY_TEXT_REPORT_FINALITY_EVIDENCE.md) | Historical finalized Bradbury deployment and fixture-run evidence. |
+
+The contract source is intentionally unchanged from the finalized evidence package. Its SHA-256 is `2a45d10e7cd3d2eedc67245171a026eea6f597e67b993b03871d8ef24032bbcf`.
 
 ## License
 
