@@ -1,0 +1,5 @@
+{
+  "baseline_report_url": "https://raw.githubusercontent.com/Manablaq/conditionproof/9cb4dd0390528ec0b0018dce0d46e65538257f95/fixtures/reports/baseline_clean.txt",
+  "evidence_report_url": "https://raw.githubusercontent.com/Manablaq/conditionproof/9cb4dd0390528ec0b0018dce0d46e65538257f95/fixtures/reports/evidence_damage_crack.txt",
+  "inspection_standard": "Compare the reported physical condition of the crate. Treat cracks, dents, breakage, missing components, surface damage, water damage, misalignment, or contamination as material issues. Ignore wording differences that do not change the reported physical condition."
+}

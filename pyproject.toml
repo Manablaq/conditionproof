@@ -1,0 +1,5 @@
+[project]
+name = "conditionproof-contract"
+version = "1.0.0"
+description = "A GenLayer Intelligent Contract primitive for consensus-backed comparison of public UTF-8 condition reports."
+requires-python = ">=3.11"

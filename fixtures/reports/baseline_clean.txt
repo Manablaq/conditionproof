@@ -1,0 +1,9 @@
+ConditionProof report fixture v1
+Asset ID: CP-CRATE-001
+Report role: baseline
+
+Observed condition:
+- Front wooden panels are intact.
+- The metal handle is attached.
+- Both front latches are present and attached.
+- No cracks, dents, breakage, missing components, surface damage, water damage, misalignment, or contamination are reported.

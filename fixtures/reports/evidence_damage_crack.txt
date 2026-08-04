@@ -1,0 +1,10 @@
+ConditionProof report fixture v1
+Asset ID: CP-CRATE-001
+Report role: later evidence
+
+Observed condition:
+- A new branching fracture crosses the center front wooden panel.
+- The fracture has visible material separation along its edges.
+- The metal handle remains attached.
+- Both front latches remain present and attached.
+- No water damage, misalignment, contamination, or missing components are reported.
